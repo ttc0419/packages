@@ -112,7 +112,7 @@ define Package/libcurl-gnutls
   $(call Package/curl/Default)
   SECTION:=libs
   CATEGORY:=Libraries
-  DEPENDS:=+libgnutls +libidn2 +zlib
+  DEPENDS:=+PACKAGE_libcurl-gnutls:libgnutls +PACKAGE_libcurl-gnutls:libidn2 +PACKAGE_libcurl-gnutls:zlib
   TITLE+= library (GnuTLS)
   ABI_VERSION:=$(PKG_ABI_VERSION)
   VARIANT:=gnutls
